@@ -1,0 +1,181 @@
+table {
+  min-width: 100%;
+}
+
+.mat-table-sticky-border-elem-right {
+  border-left: 1px solid #e0e0e0;
+}
+
+.mat-table-sticky-border-elem-left {
+  border-right: 1px solid #e0e0e0;
+}
+
+tr.example-detail-row {
+  display: table-row !important;
+}
+
+.example-element-detail {
+  overflow: hidden;
+  display: flex;
+}
+
+.hidden {
+  display: none;
+}
+
+.stripedRows {
+  background: #eaeaea !important;
+}
+
+.hoverClass:hover {
+  background: #dbdbdb !important;
+}
+
+.filters-container {
+  overflow: hidden;
+  max-height: 0px;
+  transition: max-height 0.5s ease-in-out;
+}
+
+.animate {
+  max-height: 50px !important;
+}
+
+.resize-handle {
+  display: inline-block;
+  border-right: 2px solid rgb(140, 140, 140);
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  cursor: col-resize;
+  opacity: 0;
+}
+
+.resize-handle:hover {
+  width: 20px;
+}
+
+table th:hover .resize-handle {
+  opacity: 1;
+  transition: 0.3s ease-in-out;
+}
+
+.mat-table.resizing {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  cursor: col-resize;
+}
+
+.mat-table .mat-header-cell {
+  position: relative;
+}
+
+.mat-table .mat-header-cell:not(:last-child) .resize-holder {
+  cursor: col-resize;
+  width: 20px;
+  height: 100%;
+  position: absolute;
+  right: -10px;
+  top: 0;
+  z-index: 1;
+}
+
+.toolbar-container {
+  display: flex;
+  padding: 0 15px;
+  gap: 1rem;
+  grid-auto-rows: 10px;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.mat-table-ext-container {
+  width: 100%;
+  max-width: 100%;
+  overflow: auto;
+}
+
+.column-headers {
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+.export-button .mat-button-wrapper {
+  display: flex !important;
+  width: 8em;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.toolbar-menu-container {
+  display: flex;
+  flex-direction: column;
+  margin: auto 0.8em;
+  width: 15em;
+  height: 20em;
+}
+
+.toolbar-menu-item {
+  display: flex;
+  height: 3em;
+}
+
+.toolbar-menu-checkbox {
+  margin-left: 8%;
+}
+
+.toolbar-menu-checkbox.mat-checkbox {
+  width: max-content;
+  display: flex;
+  align-items: center;
+}
+
+.hide-button .mat-button-wrapper,
+.pin-button .mat-button-wrapper {
+  display: flex !important;
+  width: 5em;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.hide-button,
+.pin-button,
+.export-button {
+  height: 3em;
+  border: 2px solid currentColor !important;
+}
+
+.showHide-menu-columns-list {
+  height: 10em;
+  max-height: 10em;
+  overflow-y: auto;
+}
+
+.mat-column-select {
+  width: 50px !important;
+}
+
+.data-row td {
+  border-bottom-width: 0 !important;
+}
+
+.example-expanded-row td {
+  border-bottom-width: 0 !important;
+}
+
+.action-column-cells {
+  width: 40px;
+  height: inherit;
+}
+
+.inline-editing-controls {
+  display: flex;
+}
+.global-search-field{
+  width: -webkit-fill-available;
+}
